@@ -1,0 +1,153 @@
+const lightColors = {
+  primary: {
+    50: '#CFECF7',
+    100: '#A0D9EF',
+    200: '#62C1E5',
+    300: '#20A7DB',
+    400: '#1C96C5',
+    500: '#1C96C5',
+    600: '#1C96C5',
+    700: '#1C96C5',
+    800: '#1C96C5',
+    900: '#1C96C5',
+  },
+  secondary: {
+    50: '#F0F9FF',
+    100: '#E0F2FE',
+    200: '#BAE6FD',
+    300: '#7DD3FC',
+    400: '#38BDF8',
+    500: '#0EA5E9',
+    600: '#0284C7',
+    700: '#0369A1',
+    800: '#075985',
+    900: '#0C4A6E',
+  },
+  neutral: {
+    50: '#FAFAFA',
+    100: '#F5F5F5',
+    200: '#E5E5E5',
+    300: '#D4D4D4',
+    400: '#A3A3A3',
+    500: '#737373',
+    600: '#525252',
+    700: '#404040',
+    800: '#262626',
+    900: '#171717',
+  },
+  success: {
+    50: '#F0FDF4',
+    500: '#22C55E',
+    600: '#16A34A',
+    700: '#15803D',
+  },
+  warning: {
+    50: '#FFFBEB',
+    500: '#F59E0B',
+    600: '#D97706',
+    700: '#B45309',
+  },
+  error: {
+    50: '#FEF2F2',
+    500: '#EF4444',
+    600: '#DC2626',
+    700: '#B91C1C',
+  },
+  background: {
+    primary: '#CFECF7',
+    secondary: '#A0D9EF',
+    tertiary: '#62C1E5',
+    white: '#FFFFFF',
+  },
+  text: {
+    primary: '#1E293B',
+    secondary: '#64748B',
+    tertiary: '#94A3B8',
+    inverse: '#FFFFFF',
+  },
+  border: {
+    light: '#E2E8F0',
+    medium: '#CBD5E1',
+    dark: '#94A3B8',
+  },
+} as const;
+
+const darkColors = {
+  primary: {
+    50: '#0C4A6E',
+    100: '#075985',
+    200: '#0369A1',
+    300: '#0284C7',
+    400: '#0EA5E9',
+    500: '#38BDF8',
+    600: '#7DD3FC',
+    700: '#BAE6FD',
+    800: '#E0F2FE',
+    900: '#F0F9FF',
+  },
+  secondary: {
+    50: '#0C4A6E',
+    100: '#075985',
+    200: '#0369A1',
+    300: '#0284C7',
+    400: '#0EA5E9',
+    500: '#38BDF8',
+    600: '#7DD3FC',
+    700: '#BAE6FD',
+    800: '#E0F2FE',
+    900: '#F0F9FF',
+  },
+  neutral: {
+    50: '#171717',
+    100: '#262626',
+    200: '#404040',
+    300: '#525252',
+    400: '#737373',
+    500: '#A3A3A3',
+    600: '#D4D4D4',
+    700: '#E5E5E5',
+    800: '#F5F5F5',
+    900: '#FAFAFA',
+  },
+  success: {
+    50: '#15803D',
+    500: '#16A34A',
+    600: '#22C55E',
+    700: '#F0FDF4',
+  },
+  warning: {
+    50: '#B45309',
+    500: '#D97706',
+    600: '#F59E0B',
+    700: '#FFFBEB',
+  },
+  error: {
+    50: '#B91C1C',
+    500: '#DC2626',
+    600: '#EF4444',
+    700: '#FEF2F2',
+  },
+  background: {
+    primary: '#0F172A',
+    secondary: '#1E293B',
+    tertiary: '#334155',
+    white: '#1E293B',
+  },
+  text: {
+    primary: '#F8FAFC',
+    secondary: '#CBD5E1',
+    tertiary: '#94A3B8',
+    inverse: '#1E293B',
+  },
+  border: {
+    light: '#334155',
+    medium: '#475569',
+    dark: '#64748B',
+  },
+} as const;
+
+export const getColors = (isDark: boolean) => isDark ? darkColors : lightColors;
+
+export const colors = lightColors;
+
+export type ColorScheme = typeof colors;
